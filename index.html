@@ -1,277 +1,222 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Issa Elsherife - Portfolio</title>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<style>
-  *{margin:0;padding:0;box-sizing:border-box;}
-  body{
-    font-family:'Inter',sans-serif;
-    color:#333;
-    background:#f5f5f5;
-    overflow-x:hidden;
-  }
-
-  /* ===== Hero Section ===== */
-  header{
-    position:relative;
-    text-align:center;
-    padding:100px 20px 150px;
-    background:#fff;
-  }
-  .profile-img{
-    width:180px;height:180px;
-    border-radius:50%;
-    object-fit:cover;
-    border:5px solid #e0e0e0;
-    box-shadow:0 0 15px rgba(0,0,0,0.05);
-    animation:pulse 3s infinite alternate;
-  }
-  @keyframes pulse{
-    0%{transform:scale(1);}
-    100%{transform:scale(1.05);}
-  }
-  header h1{
-    font-size:3rem;
-    margin-top:15px;
-    font-weight:600;
-    color:#222;
-  }
-  header p.subtitle{
-    font-size:1.2rem;
-    color:#555;
-  }
-  nav{
-    margin-top:20px;
-  }
-  nav a{
-    margin:0 15px;
-    color:#555;
-    text-decoration:none;
-    font-weight:500;
-    transition:0.3s;
-  }
-  nav a:hover{color:#00B4D8;}
-
-  /* ===== Waves Background ===== */
-  .waves{
-    position:absolute;
-    bottom:0;
-    width:100%;
-    height:150px;
-    overflow:hidden;
-    line-height:0;
-  }
-  .wave{
-    position:relative;
-    display:block;
-    width:200%;
-    height:150px;
-    background:rgba(0,180,216,0.08);
-    border-radius:100% 50%;
-    animation:waveAnim 10s infinite linear;
-  }
-  .wave:nth-child(2){
-    animation-delay:-5s;
-    opacity:0.5;
-  }
-  @keyframes waveAnim{
-    0%{transform:translateX(0);}
-    100%{transform:translateX(-50%);}
-  }
-
-  /* ===== Section Container ===== */
-  .container{
-    width:80%;
-    max-width:900px;
-    margin:60px auto;
-    padding:30px;
-    background:#fff;
-    border-radius:15px;
-    box-shadow:0 0 15px rgba(0,0,0,0.05);
-    opacity:0;transform:translateY(50px);
-    transition:all 1s ease;
-  }
-  .container.show{opacity:1;transform:translateY(0);}
-  .section-title{
-    font-size:2rem;
-    margin-bottom:20px;
-    display:flex;
-    align-items:center;
-    gap:15px;
-    color:#222;
-    font-weight:600;
-  }
-  .section-title i{color:#00B4D8;font-size:1.5rem;}
-  .section-content{font-size:1.05rem;color:#555;}
-  ul{margin-left:20px;margin-top:10px;font-size:1.05rem;color:#555;}
-
-  /* Skills */
-  .skills{
-    display:flex;
-    flex-wrap:wrap;
-    gap:12px;
-    margin-top:10px;
-  }
-  .skill{
-    background:#f0f0f0;
-    color:#333;
-    padding:10px 18px;
-    border-radius:25px;
-    font-size:0.95rem;
-    transition:0.3s;
-  }
-  .skill:hover{
-    background:#00B4D8;
-    color:#fff;
-    transform:scale(1.05);
-  }
-
-  /* Buttons */
-  .buttons-group{
-    text-align:center;
-    margin:40px 0;
-  }
-  .btn{
-    display:inline-block;
-    background:#00B4D8;
-    color:white;
-    padding:12px 25px;
-    margin:0 15px;
-    border:none;
-    border-radius:30px;
-    cursor:pointer;
-    font-weight:500;
-    transition:0.3s;
-    text-decoration:none;
-    font-size:1rem;
-  }
-  .btn i{margin-right:8px;}
-  .btn:hover{
-    background:#0090b0;
-    transform:scale(1.05);
-  }
-
-  /* Footer */
-  footer{
-    text-align:center;
-    padding:30px;
-    color:#777;
-    margin-top:60px;
-    font-size:0.9rem;
-  }
-
-  #dynamic-message{
-    color:#00B4D8;
-    font-weight:500;
-    text-align:center;
-    margin-top:15px;
-    font-size:1rem;
-  }
-
-  @media(max-width:700px){
-    header h1{font-size:2.2rem;}
-    .profile-img{width:150px;height:150px;}
-    .section-title{font-size:1.6rem;}
-    .btn{margin:10px 5px;}
-  }
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Issa Elsherife, Software Engineering student in Libya</title>
+<meta name="description" content="Portfolio of Issa Elsherife, a Software Engineering student at LIMU in Benghazi, Libya. Laravel web apps, Python image processing and cloud projects.">
+<meta name="theme-color" content="#4075c5">
+<link rel="canonical" href="https://issa5883-stack.github.io/issa5883-stack.lgithub.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Issa Elsherife, Software Engineering student">
+<meta property="og:description" content="Laravel web apps, Python image processing and cloud projects.">
+<meta property="og:url" content="https://issa5883-stack.github.io/issa5883-stack.lgithub.io/">
+<meta property="og:image" content="https://issa5883-stack.github.io/issa5883-stack.lgithub.io/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/alexandria-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#projects" data-t="skip">Skip to projects</a>
 
-<header>
-  <img src="c:\Users\AG\OneDrive\Pictures\IMG_9355.jpg" alt="Profile Photo" class="profile-img">
-  <h1>Issa Elsherife</h1>
-  <p class="subtitle">Software Engineer | Data Enthusiast</p>
-  <nav>
-    <a href="#about"><i class="fa-solid fa-user"></i> About</a>
-    <a href="#experience"><i class="fa-solid fa-briefcase"></i> Experience</a>
-    <a href="#skills"><i class="fa-solid fa-code"></i> Skills</a>
-    <a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a>
-  </nav>
-  <div class="waves">
-    <span class="wave"></span>
-    <span class="wave"></span>
+<header class="top" id="top">
+  <div class="wrap top__in">
+    <a class="top__name" href="#home" data-t="first">Issa</a>
+    <nav aria-label="Main">
+      <a href="#projects" data-t="navProjects">Projects</a>
+      <a href="#background" data-t="navBackground">Background</a>
+      <a href="#contact" data-t="navContact">Contact</a>
+    </nav>
+    <button type="button" id="lang" lang="ar">عربي</button>
   </div>
 </header>
 
-<div id="about" class="container">
-  <h2 class="section-title"><i class="fa-solid fa-user"></i> About Me</h2>
-  <div class="section-content">
-    Motivated Software Engineering student with experience in building dashboards, chatbots, and data visualization. I love turning data into actionable insights and solving complex problems with elegant solutions.
+<main>
+  <section class="hero" id="home">
+    <h1 class="hero__name" data-t="name"><span>Issa</span> <span>Elsherife</span></h1>
+    <div class="hero__photo">
+      <img src="assets/issa-madrid-1400.webp" srcset="assets/issa-madrid-800.webp 800w, assets/issa-madrid-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 46vw" width="1400" height="2240" fetchpriority="high" data-alt="altHero" alt="Issa sitting on a stone bench in palace gardens under a clear blue sky">
+    </div>
+    <div class="hero__text">
+      <p data-t="intro">Software Engineering student at LIMU in Benghazi, Libya. I build web apps with Laravel, image processing tools with Python, and services that run on Docker and Kubernetes.</p>
+      <div class="actions">
+        <a class="btn" href="#projects" data-t="seeProjects">See my projects</a>
+        <a class="btn btn--line" href="assets/Issa-Elsherife-CV.pdf" download data-t="getCv">Download CV</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="projects">
+    <div class="wrap books">
+      <div class="books__text">
+        <h2 data-t="booksH">BooksWeb, a digital library</h2>
+        <p class="lead" data-t="booksP">People read, share and review PDF books here. Members submit a book, an administrator checks it, and only then does it go public.</p>
+        <ul class="ticks">
+          <li data-t="books1">Complete English and Arabic interface, right-to-left included</li>
+          <li data-t="books2">Ratings, comments and sign-in with Google</li>
+          <li data-t="books3">Admin area for requests, users and statistics</li>
+          <li data-t="books4">Feature tests written with PHPUnit</li>
+        </ul>
+        <p class="built"><span class="ltr">Laravel 13, PHP 8.4, MySQL</span></p>
+        <a class="btn" href="https://github.com/issa5883-stack/book-store-web-app" data-t="booksL">View BooksWeb code</a>
+      </div>
+      <div class="books__shots">
+        <div class="shot"><img src="assets/booksweb-home.webp" width="1600" height="762" loading="lazy" data-alt="altBooks1" alt="BooksWeb home page with a search box and popular books"></div>
+        <div class="shot"><img src="assets/booksweb-book.webp" width="1600" height="762" loading="lazy" data-alt="altBooks2" alt="BooksWeb page for an Arabic book with its rating, download and read buttons"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec--night" id="census">
+    <div class="wrap">
+      <div class="split">
+        <h2 data-t="ceH">Census 1954, from paper to data</h2>
+        <div class="split__side">
+          <p class="lead" data-t="ceP">A team project that digitizes handwritten Arabic census pages. I wrote the table detection: it straightens the page, finds the printed lines and marks every cell for text recognition.</p>
+          <p class="built"><span class="ltr">Python, OpenCV, NumPy</span></p>
+          <a class="link" href="https://github.com/mohamedelsherife/1954-Census-Digitization-Project-second-version" data-t="ceL">View census code</a>
+        </div>
+      </div>
+      <div class="scan__bar">
+        <div class="seg" role="group" data-label="segLabel" aria-label="Detection step">
+          <button type="button" data-step="lines" aria-pressed="false" data-t="stLines">Find the lines</button>
+          <button type="button" data-step="cells" aria-pressed="true" data-t="stCells">Mark the cells</button>
+        </div>
+        <p data-t="ceNote">Real output for one page. The families' details are left out.</p>
+      </div>
+      <div class="scan" id="scan" dir="ltr">
+        <div class="scan__in">
+          <img src="assets/census-lines.webp" width="1650" height="812" loading="lazy" data-alt="altCensus" alt="Table lines detected on a 1954 census page, divided into cells">
+          <svg id="cells" viewBox="0 0 3300 1625" aria-hidden="true"></svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec--sky" id="devopshub">
+    <div class="wrap">
+      <div class="split">
+        <h2 data-t="hubH">DevOpsHub, two apps sharing one Redis</h2>
+        <div class="split__side">
+          <p class="lead" data-t="hubP">One app collects messages, the other counts them, and Docker Compose starts everything. I built it with a teammate and wrote the message collector. Send a message to see how it works.</p>
+          <p class="built"><span class="ltr">Node.js, Express, Redis, Docker Compose</span></p>
+          <a class="link" href="https://github.com/issa5883-stack/DevOpsHub" data-t="hubL">View DevOpsHub code</a>
+        </div>
+      </div>
+      <div class="hub">
+        <form class="node" id="hubForm" novalidate>
+          <div class="node__top"><h3 data-t="app1">Message collector</h3><span>:3000</span></div>
+          <div class="field">
+            <label for="msg" data-t="msgLabel">Your message</label>
+            <input id="msg" name="message" maxlength="60" autocomplete="off" aria-describedby="msgErr">
+            <p class="err" id="msgErr" role="alert"></p>
+          </div>
+          <button class="btn" type="submit" data-t="send">Send message</button>
+          <button class="btn btn--line" type="button" id="visit" data-t="visit">Add a visit</button>
+        </form>
+        <div class="wire" id="w1" aria-hidden="true"><i></i></div>
+        <div class="node node--redis">
+          <div class="node__top"><h3 class="ltr">Redis</h3><span>:6379</span></div>
+          <ul class="queue" id="queue"><li>hello from app 1</li></ul>
+          <p class="cmd" id="cmd">RPUSH messages "hello from app 1"</p>
+        </div>
+        <div class="wire" id="w2" aria-hidden="true"><i></i></div>
+        <div class="node">
+          <div class="node__top"><h3 data-t="app2">Dashboard</h3><span>:3001</span></div>
+          <dl class="stats" aria-live="polite">
+            <div><dt data-t="totalM">Total messages</dt><dd id="nM">1</dd></div>
+            <div><dt data-t="totalV">Total visits</dt><dd id="nV">1</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="cloudscale">
+    <div class="wrap cloud">
+      <div class="cloud__text">
+        <h2 data-t="clH">CloudScale, an app on Azure Kubernetes</h2>
+        <p class="lead" data-t="clP">Three of us took a Node.js app from a code push to a Kubernetes cluster. I wrote Terraform files for the registry and the cluster, and the load balancer that brings visitors in.</p>
+        <p class="built"><span class="ltr">Terraform, Kubernetes, Azure, GitHub Actions</span></p>
+        <a class="btn" href="https://github.com/mohamedelsherife/cloudscale-final" data-t="clL">View CloudScale code</a>
+      </div>
+      <div class="ship">
+        <ol class="ship__steps">
+          <li data-t="cl1">Build and test the image</li>
+          <li data-t="cl2">Push it to the registry</li>
+          <li data-t="cl3">Wait for a person to approve</li>
+          <li data-t="cl4">Deploy to the cluster</li>
+        </ol>
+        <div class="ship__cluster">
+          <p class="ship__lb" data-t="clLb">Load balancer</p>
+          <ul class="ship__pods"><li data-t="pod1">Copy 1</li><li data-t="pod2">Copy 2</li><li data-t="pod3">Copy 3</li></ul>
+          <p data-t="clPods">Three copies of the app share the visitors. Kubernetes restarts a copy that stops answering.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec--line" id="more">
+    <div class="wrap">
+      <h2 data-t="moreH">More projects on GitHub</h2>
+      <ul class="repos" id="repos">
+        <li><a href="https://github.com/issa5883-stack/web-practice"><h3>Student and course system</h3><p>Laravel practice project with separate student and admin sign-in, course groups, schedules and grades.</p><time datetime="2026-12-20">December 2026</time></a></li>
+        <li><a href="https://github.com/issa5883-stack/nodejs-ci-example"><h3>Node.js CI/CD pipeline</h3><p>GitHub Actions lab: tests on every push, then simulated staging and production deployments.</p><time datetime="2026-11-21">November 2026</time></a></li>
+        <li><a href="https://github.com/mohamedelsherife/FitPulse"><h3>VORTEX gym website</h3><p>Built by a team of six with Bootstrap and JavaScript. I made the home page and the shared styles.</p><time datetime="2026-08-14">August 2026</time></a></li>
+        <li><a href="https://github.com/issa5883-stack/university-portal-starter"><h3>University Portal</h3><p>Laravel system for departments, students, courses and enrollments. I led the team and built the shared interface components.</p><time datetime="2026-07-03">July 2026</time></a></li>
+      </ul>
+      <a class="link" href="https://github.com/issa5883-stack?tab=repositories" data-t="allRepos">See all repositories</a>
+    </div>
+  </section>
+
+  <section class="sec sec--sky" id="background">
+    <div class="wrap about">
+      <div class="about__photo"><img src="assets/issa-portrait.webp" width="960" height="1200" loading="lazy" data-alt="altPortrait" alt="Portrait of Issa in sunglasses and a blue T-shirt beside a garden pond"></div>
+      <div class="about__text">
+        <h2 data-t="bgH">Experience, studies and skills</h2>
+        <div class="job">
+          <h3 data-t="jobT">Intern at Tatweer Research</h3>
+          <p class="job__when" data-t="jobW">August to September 2025</p>
+          <ul>
+            <li data-t="job1">Built an Amazon sales dashboard</li>
+            <li data-t="job2">Developed a chatbot for Wahda Bank</li>
+            <li data-t="job3">Built a data cleaning page with Streamlit</li>
+          </ul>
+        </div>
+        <div class="job">
+          <h3 data-t="eduT">Software Engineering at LIMU</h3>
+          <p class="job__when" data-t="eduW">Libyan International Medical University, 2023 to 2027</p>
+        </div>
+        <div class="job">
+          <dl class="skills">
+            <dt data-t="skWeb">Web</dt><dd><span class="ltr">Laravel, PHP, Node.js, HTML, CSS, Bootstrap</span></dd>
+            <dt data-t="skData">Data</dt><dd><span class="ltr">Python, OpenCV, Pandas, NumPy, Matplotlib, Streamlit, Power BI</span></dd>
+            <dt data-t="skDb">Databases</dt><dd><span class="ltr">MySQL, SQL Server, Redis</span></dd>
+            <dt data-t="skTools">Tools</dt><dd><span class="ltr">Git, GitHub Actions, Docker, Kubernetes, Terraform, Azure</span></dd>
+            <dt data-t="skLang">Also</dt><dd><span class="ltr">Java, C++</span></dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <h2 data-t="ctH">Contact me about a project or a job</h2>
+    <a class="contact__mail ltr" href="mailto:issaalsherife@gmail.com">issaalsherife@gmail.com</a>
+    <div class="actions">
+      <button class="btn" type="button" id="copy" data-t="copy">Copy email address</button>
+      <a class="btn btn--line" href="https://www.linkedin.com/in/issa-alsherife-b82a7a384/">LinkedIn</a>
+      <a class="btn btn--line" href="https://github.com/issa5883-stack">GitHub</a>
+      <a class="btn btn--line ltr" href="tel:+218928619293">+218 92-861-9293</a>
+    </div>
+    <p class="sr" id="copied" role="status"></p>
+    <div class="foot"><span data-t="footName">© 2026 Issa Elsherife</span><span data-t="footPlace">Benghazi, Libya</span></div>
   </div>
-</div>
-
-<div id="experience" class="container">
-  <h2 class="section-title"><i class="fa-solid fa-briefcase"></i> Experience</h2>
-  <ul>
-    <li>Tatweer Research Internship (Python, Streamlit, Data Dashboard) — Aug-Sep 2025</li>
-    <li>Developed Chatbot for Wahda Bank</li>
-    <li>Amazon Dashboard for decision making</li>
-  </ul>
-</div>
-
-<div id="skills" class="container">
-  <h2 class="section-title"><i class="fa-solid fa-code"></i> Skills</h2>
-  <div class="skills">
-    <div class="skill">Python</div>
-    <div class="skill">Streamlit</div>
-    <div class="skill">Data Viz</div>
-    <div class="skill">Power BI</div>
-    <div class="skill">Problem Solving</div>
-    <div class="skill">Teamwork</div>
-    <div class="skill">C++</div>
-    <div class="skill">Java</div>
-  </div>
-</div>
-
-<div id="contact" class="container">
-  <h2 class="section-title"><i class="fa-solid fa-envelope"></i> Contact</h2>
-  <p><i class="fa-solid fa-envelope"></i> Email: <a href="mailto:issaalsherife@gmail.com" style="color:#00B4D8;">issaalsherife@gmail.com</a></p>
-  <p><i class="fa-solid fa-phone"></i> Phone: +218 92-861-9293</p>
-  <p id="dynamic-message"></p>
-  <div class="buttons-group">
-    <a class="btn" href="https://github.com/issa5883-stack" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
-    <a class="btn" href="https://www.linkedin.com/in/issa-alsherife-b82a7a384/" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
-    <a class="btn" href="c:\Users\AG\Downloads\Telegram Desktop\Issa_Elsherife.cv.15.9.25.pdf" target="_blank"><i class="fa-solid fa-file"></i> Download CV</a>
-  </div>
-</div>
-
-<footer>
-  &copy; 2025 Issa Elsherife. All rights reserved.
 </footer>
 
-<script>
-  const messages=[
-    "Turning ideas into solutions.",
-    "Building dashboards & chatbots.",
-    "Let's connect!"
-  ];
-  let i=0;
-  function showMessage(){
-    document.getElementById('dynamic-message').textContent=messages[i];
-    i=(i+1)%messages.length;
-  }
-  setInterval(showMessage,3000);
-  showMessage();
-
-  // Scroll Animation
-  const sections=document.querySelectorAll('.container');
-  function checkScroll(){
-    const triggerBottom=window.innerHeight*0.85; 
-    sections.forEach(sec=>{
-      const secTop=sec.getBoundingClientRect().top;
-      if(secTop<triggerBottom){sec.classList.add('show');}
-    });
-  }
-  window.addEventListener('scroll',checkScroll);
-  checkScroll();
-</script>
-
+<script src="script.js"></script>
 </body>
 </html>
-
-
