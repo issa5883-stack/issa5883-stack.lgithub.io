@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Issa Elsherife, Software Engineering student in Libya</title>
-<meta name="description" content="Portfolio of Issa Elsherife, a Software Engineering student at LIMU in Benghazi, Libya. Laravel web apps, Python image processing and cloud projects.">
+<meta name="description" content="Portfolio of Issa Elsherife, a Software Engineering student at LIMU in Benghazi, Libya. Web apps, Python dashboards and cloud projects.">
 <meta name="theme-color" content="#4075c5">
 <link rel="canonical" href="https://issa5883-stack.github.io/issa5883-stack.lgithub.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Issa Elsherife, Software Engineering student">
-<meta property="og:description" content="Laravel web apps, Python image processing and cloud projects.">
+<meta property="og:description" content="Web apps, Python dashboards and cloud projects.">
 <meta property="og:url" content="https://issa5883-stack.github.io/issa5883-stack.lgithub.io/">
 <meta property="og:image" content="https://issa5883-stack.github.io/issa5883-stack.lgithub.io/assets/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -25,7 +25,7 @@
     <a class="top__name" href="#home" data-t="first">Issa</a>
     <nav aria-label="Main">
       <a href="#projects" data-t="navProjects">Projects</a>
-      <a href="#background" data-t="navBackground">Background</a>
+      <a href="#about" data-t="navBackground">About</a>
       <a href="#contact" data-t="navContact">Contact</a>
     </nav>
     <button type="button" id="lang" lang="ar">عربي</button>
@@ -39,7 +39,7 @@
       <img src="assets/issa-madrid-1400.webp" srcset="assets/issa-madrid-800.webp 800w, assets/issa-madrid-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 46vw" width="1400" height="2240" fetchpriority="high" data-alt="altHero" alt="Issa sitting on a stone bench in palace gardens under a clear blue sky">
     </div>
     <div class="hero__text">
-      <p data-t="intro">Software Engineering student at LIMU in Benghazi, Libya. I build web apps with Laravel, image processing tools with Python, and services that run on Docker and Kubernetes.</p>
+      <p data-t="intro">Software Engineering student at LIMU in Benghazi, Libya. I build web apps with Laravel, dashboards with Python, and services that run on Docker and Kubernetes.</p>
       <div class="actions">
         <a class="btn" href="#projects" data-t="seeProjects">See my projects</a>
         <a class="btn btn--line" href="assets/Issa-Elsherife-CV.pdf" download data-t="getCv">Download CV</a>
@@ -47,130 +47,74 @@
     </div>
   </section>
 
-  <section class="sec" id="projects">
-    <div class="wrap books">
-      <div class="books__text">
-        <h2 data-t="booksH">BooksWeb, a digital library</h2>
-        <p class="lead" data-t="booksP">People read, share and review PDF books here. Members submit a book, an administrator checks it, and only then does it go public.</p>
-        <ul class="ticks">
-          <li data-t="books1">Complete English and Arabic interface, right-to-left included</li>
-          <li data-t="books2">Ratings, comments and sign-in with Google</li>
-          <li data-t="books3">Admin area for requests, users and statistics</li>
-          <li data-t="books4">Feature tests written with PHPUnit</li>
-        </ul>
-        <p class="built"><span class="ltr">Laravel 13, PHP 8.4, MySQL</span></p>
-        <a class="btn" href="https://github.com/issa5883-stack/book-store-web-app" data-t="booksL">View BooksWeb code</a>
+  <section class="sec sec--gym" id="projects">
+    <div class="wrap">
+      <div class="split">
+        <h2 data-t="gymH">VORTEX, a gym website</h2>
+        <div class="split__side">
+          <p class="lead" data-t="gymP">Members pick a workout, check their BMI, book a trainer and follow their progress. Six of us built it. I made the home page, with its charts, and the shared styles.</p>
+          <p class="built"><span class="ltr">HTML, CSS, JavaScript, Bootstrap, Chart.js</span></p>
+          <a class="btn" href="https://github.com/mohamedelsherife/FitPulse" data-t="gymL">View VORTEX code</a>
+        </div>
       </div>
-      <div class="books__shots">
+      <div class="shots">
+        <div class="shot shot--wide"><img src="assets/vortex-home.webp" width="1440" height="752" loading="lazy" data-alt="altGym1" alt="VORTEX home page with the headline Welcome to Vortex over a photo of a weightlifter"></div>
+        <div class="shot"><img src="assets/vortex-charts.webp" width="1320" height="612" loading="lazy" data-alt="altGym2" alt="VORTEX charts for weekly calories, muscle focus and program popularity"></div>
+        <div class="shot"><img src="assets/vortex-programs.webp" width="1440" height="668" loading="lazy" data-alt="altGym3" alt="VORTEX workout programs page"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="booksweb">
+    <div class="wrap">
+      <div class="split">
+        <h2 data-t="booksH">BooksWeb, a digital library</h2>
+        <div class="split__side">
+          <p class="lead" data-t="booksP">People read, share and review PDF books in English or Arabic. Members submit a book, an administrator checks it, and only then does it go public.</p>
+          <p class="built"><span class="ltr">Laravel, PHP, MySQL</span></p>
+          <a class="btn" href="https://github.com/issa5883-stack/book-store-web-app" data-t="booksL">View BooksWeb code</a>
+        </div>
+      </div>
+      <div class="shots">
         <div class="shot"><img src="assets/booksweb-home.webp" width="1600" height="762" loading="lazy" data-alt="altBooks1" alt="BooksWeb home page with a search box and popular books"></div>
         <div class="shot"><img src="assets/booksweb-book.webp" width="1600" height="762" loading="lazy" data-alt="altBooks2" alt="BooksWeb page for an Arabic book with its rating, download and read buttons"></div>
       </div>
     </div>
   </section>
 
-  <section class="sec sec--night" id="census">
+  <section class="sec sec--sky" id="cloud">
     <div class="wrap">
-      <div class="split">
-        <h2 data-t="ceH">Census 1954, from paper to data</h2>
-        <div class="split__side">
-          <p class="lead" data-t="ceP">A team project that digitizes handwritten Arabic census pages. I wrote the table detection: it straightens the page, finds the printed lines and marks every cell for text recognition.</p>
-          <p class="built"><span class="ltr">Python, OpenCV, NumPy</span></p>
-          <a class="link" href="https://github.com/mohamedelsherife/1954-Census-Digitization-Project-second-version" data-t="ceL">View census code</a>
-        </div>
-      </div>
-      <div class="scan__bar">
-        <div class="seg" role="group" data-label="segLabel" aria-label="Detection step">
-          <button type="button" data-step="lines" aria-pressed="false" data-t="stLines">Find the lines</button>
-          <button type="button" data-step="cells" aria-pressed="true" data-t="stCells">Mark the cells</button>
-        </div>
-        <p data-t="ceNote">Real output for one page. The families' details are left out.</p>
-      </div>
-      <div class="scan" id="scan" dir="ltr">
-        <div class="scan__in">
-          <img src="assets/census-lines.webp" width="1650" height="812" loading="lazy" data-alt="altCensus" alt="Table lines detected on a 1954 census page, divided into cells">
-          <svg id="cells" viewBox="0 0 3300 1625" aria-hidden="true"></svg>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec sec--sky" id="devopshub">
-    <div class="wrap">
-      <div class="split">
-        <h2 data-t="hubH">DevOpsHub, two apps sharing one Redis</h2>
-        <div class="split__side">
-          <p class="lead" data-t="hubP">One app collects messages, the other counts them, and Docker Compose starts everything. I built it with a teammate and wrote the message collector. Send a message to see how it works.</p>
-          <p class="built"><span class="ltr">Node.js, Express, Redis, Docker Compose</span></p>
+      <h2 data-t="cloudH">Cloud and Docker projects</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>CloudScale</h3>
+          <p data-t="clP">A Node.js app that goes from a code push to a Kubernetes cluster on Azure. In a team of three, I wrote Terraform files for the cluster and set up its load balancer.</p>
+          <p class="built"><span class="ltr">Terraform, Kubernetes, Azure</span></p>
+          <a class="link" href="https://github.com/mohamedelsherife/cloudscale-final" data-t="clL">View CloudScale code</a>
+        </article>
+        <article class="card">
+          <h3>DevOpsHub</h3>
+          <p data-t="hubP">Two web apps that share one Redis database: one collects messages, the other counts them. In a team of two, I wrote the app that collects messages.</p>
+          <p class="built"><span class="ltr">Node.js, Redis, Docker Compose</span></p>
           <a class="link" href="https://github.com/issa5883-stack/DevOpsHub" data-t="hubL">View DevOpsHub code</a>
-        </div>
-      </div>
-      <div class="hub">
-        <form class="node" id="hubForm" novalidate>
-          <div class="node__top"><h3 data-t="app1">Message collector</h3><span>:3000</span></div>
-          <div class="field">
-            <label for="msg" data-t="msgLabel">Your message</label>
-            <input id="msg" name="message" maxlength="60" autocomplete="off" aria-describedby="msgErr">
-            <p class="err" id="msgErr" role="alert"></p>
-          </div>
-          <button class="btn" type="submit" data-t="send">Send message</button>
-          <button class="btn btn--line" type="button" id="visit" data-t="visit">Add a visit</button>
-        </form>
-        <div class="wire" id="w1" aria-hidden="true"><i></i></div>
-        <div class="node node--redis">
-          <div class="node__top"><h3 class="ltr">Redis</h3><span>:6379</span></div>
-          <ul class="queue" id="queue"><li>hello from app 1</li></ul>
-          <p class="cmd" id="cmd">RPUSH messages "hello from app 1"</p>
-        </div>
-        <div class="wire" id="w2" aria-hidden="true"><i></i></div>
-        <div class="node">
-          <div class="node__top"><h3 data-t="app2">Dashboard</h3><span>:3001</span></div>
-          <dl class="stats" aria-live="polite">
-            <div><dt data-t="totalM">Total messages</dt><dd id="nM">1</dd></div>
-            <div><dt data-t="totalV">Total visits</dt><dd id="nV">1</dd></div>
-          </dl>
-        </div>
+        </article>
       </div>
     </div>
   </section>
 
-  <section class="sec" id="cloudscale">
-    <div class="wrap cloud">
-      <div class="cloud__text">
-        <h2 data-t="clH">CloudScale, an app on Azure Kubernetes</h2>
-        <p class="lead" data-t="clP">Three of us took a Node.js app from a code push to a Kubernetes cluster. I wrote Terraform files for the registry and the cluster, and the load balancer that brings visitors in.</p>
-        <p class="built"><span class="ltr">Terraform, Kubernetes, Azure, GitHub Actions</span></p>
-        <a class="btn" href="https://github.com/mohamedelsherife/cloudscale-final" data-t="clL">View CloudScale code</a>
-      </div>
-      <div class="ship">
-        <ol class="ship__steps">
-          <li data-t="cl1">Build and test the image</li>
-          <li data-t="cl2">Push it to the registry</li>
-          <li data-t="cl3">Wait for a person to approve</li>
-          <li data-t="cl4">Deploy to the cluster</li>
-        </ol>
-        <div class="ship__cluster">
-          <p class="ship__lb" data-t="clLb">Load balancer</p>
-          <ul class="ship__pods"><li data-t="pod1">Copy 1</li><li data-t="pod2">Copy 2</li><li data-t="pod3">Copy 3</li></ul>
-          <p data-t="clPods">Three copies of the app share the visitors. Kubernetes restarts a copy that stops answering.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec sec--line" id="more">
+  <section class="sec" id="more">
     <div class="wrap">
       <h2 data-t="moreH">More projects on GitHub</h2>
       <ul class="repos" id="repos">
         <li><a href="https://github.com/issa5883-stack/web-practice"><h3>Student and course system</h3><p>Laravel practice project with separate student and admin sign-in, course groups, schedules and grades.</p><time datetime="2026-12-20">December 2026</time></a></li>
         <li><a href="https://github.com/issa5883-stack/nodejs-ci-example"><h3>Node.js CI/CD pipeline</h3><p>GitHub Actions lab: tests on every push, then simulated staging and production deployments.</p><time datetime="2026-11-21">November 2026</time></a></li>
-        <li><a href="https://github.com/mohamedelsherife/FitPulse"><h3>VORTEX gym website</h3><p>Built by a team of six with Bootstrap and JavaScript. I made the home page and the shared styles.</p><time datetime="2026-08-14">August 2026</time></a></li>
         <li><a href="https://github.com/issa5883-stack/university-portal-starter"><h3>University Portal</h3><p>Laravel system for departments, students, courses and enrollments. I led the team and built the shared interface components.</p><time datetime="2026-07-03">July 2026</time></a></li>
       </ul>
       <a class="link" href="https://github.com/issa5883-stack?tab=repositories" data-t="allRepos">See all repositories</a>
     </div>
   </section>
 
-  <section class="sec sec--sky" id="background">
+  <section class="sec sec--sky" id="about">
     <div class="wrap about">
       <div class="about__photo"><img src="assets/issa-portrait.webp" width="960" height="1200" loading="lazy" data-alt="altPortrait" alt="Portrait of Issa in sunglasses and a blue T-shirt beside a garden pond"></div>
       <div class="about__text">
@@ -191,7 +135,7 @@
         <div class="job">
           <dl class="skills">
             <dt data-t="skWeb">Web</dt><dd><span class="ltr">Laravel, PHP, Node.js, HTML, CSS, Bootstrap</span></dd>
-            <dt data-t="skData">Data</dt><dd><span class="ltr">Python, OpenCV, Pandas, NumPy, Matplotlib, Streamlit, Power BI</span></dd>
+            <dt data-t="skData">Data</dt><dd><span class="ltr">Python, Pandas, NumPy, Matplotlib, Streamlit, Power BI</span></dd>
             <dt data-t="skDb">Databases</dt><dd><span class="ltr">MySQL, SQL Server, Redis</span></dd>
             <dt data-t="skTools">Tools</dt><dd><span class="ltr">Git, GitHub Actions, Docker, Kubernetes, Terraform, Azure</span></dd>
             <dt data-t="skLang">Also</dt><dd><span class="ltr">Java, C++</span></dd>
@@ -204,15 +148,19 @@
 
 <footer class="contact" id="contact">
   <div class="wrap">
-    <h2 data-t="ctH">Contact me about a project or a job</h2>
-    <a class="contact__mail ltr" href="mailto:issaalsherife@gmail.com">issaalsherife@gmail.com</a>
-    <div class="actions">
-      <button class="btn" type="button" id="copy" data-t="copy">Copy email address</button>
-      <a class="btn btn--line" href="https://www.linkedin.com/in/issa-alsherife-b82a7a384/">LinkedIn</a>
-      <a class="btn btn--line" href="https://github.com/issa5883-stack">GitHub</a>
-      <a class="btn btn--line ltr" href="tel:+218928619293">+218 92-861-9293</a>
+    <div class="contact__in">
+      <div class="contact__cv">
+        <h2 data-t="ctH">CV and contact</h2>
+        <p data-t="ctP">Write to me about a project, an internship or a job.</p>
+        <a class="btn" href="assets/Issa-Elsherife-CV.pdf" download data-t="getCv">Download CV</a>
+      </div>
+      <ul class="reach">
+        <li><a href="mailto:issaalsherife@gmail.com"><span data-t="lbMail">Email</span><b class="ltr">issaalsherife@gmail.com</b></a></li>
+        <li><a href="tel:+218928619293"><span data-t="lbPhone">Phone</span><b class="ltr">+218 92-861-9293</b></a></li>
+        <li><a href="https://www.linkedin.com/in/issa-alsherife-b82a7a384/"><span class="ltr">LinkedIn</span><b class="ltr">issa-alsherife</b></a></li>
+        <li><a href="https://github.com/issa5883-stack"><span class="ltr">GitHub</span><b class="ltr">issa5883-stack</b></a></li>
+      </ul>
     </div>
-    <p class="sr" id="copied" role="status"></p>
     <div class="foot"><span data-t="footName">© 2026 Issa Elsherife</span><span data-t="footPlace">Benghazi, Libya</span></div>
   </div>
 </footer>
